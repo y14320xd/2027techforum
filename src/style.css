@@ -1,0 +1,19 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.hero-section {
+  min-height: 100vh;
+  padding-top: 76px;
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(14, 116, 144, 0.72)),
+    url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80')
+      center/cover no-repeat;
+}
+
+.speaker-img {
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #0dcaf0;
+}
